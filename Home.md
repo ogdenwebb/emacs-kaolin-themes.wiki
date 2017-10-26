@@ -6,7 +6,7 @@ Kaolin themes are based on the pallete that was originally inspired by Sierra.vi
 #  This package includes the following themes               
                                                                    
  * [kaolin-dark](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-dark-theme) - a dark jade variant inspired by Sierra.vim        
- * kaolin-light - light variant of the original kaolin-dark        
+ * [kaolin-light](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-light-theme) - light variant of the original kaolin-dark        
  * [kaolin-eclipse](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-eclipse-theme) - a dark purple variant                          
                                                                    
 Coming soon:                                                       
