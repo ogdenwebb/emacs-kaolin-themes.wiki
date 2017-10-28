@@ -8,11 +8,8 @@ Kaolin themes are based on the pallete that was originally inspired by Sierra.vi
  * [kaolin-dark](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-dark-theme) - a dark jade variant inspired by [Sierra.vim](https://github.com/AlessandroYorba/Sierra)        
  * [kaolin-light](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-light-theme) - light variant of the original kaolin-dark        
  * [kaolin-eclipse](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-eclipse-theme) - a dark purple variant                          
-                                                                   
-Coming soon:                                                       
-                                                                   
- * kaolin-ocean - dark blue variant                                
-                                                                   
+* [kaolin-ocean](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-ocean-theme) - a dark blue variant.                                                                   
+ 
 #  Configuration example
 ```emacs-lisp                                                       
 (require 'kaolin-themes)                                           
