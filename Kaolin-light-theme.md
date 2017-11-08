@@ -1,4 +1,4 @@
-Light variant of the original kaolin theme
+Light variant of the original `kaolin-dark` theme
 
 # Screenshots.
 
