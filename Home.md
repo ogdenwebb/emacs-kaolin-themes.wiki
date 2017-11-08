@@ -1,7 +1,7 @@
 ![kaolin-logo](https://user-images.githubusercontent.com/9018005/31884317-5715a32c-b7f5-11e7-8dce-0416051f55ce.png)
 
 Kaolin is a set of eye pleasing themes for GNU Emacs with support a large number of modes and external packages.        
-Kaolin themes are based on the pallete that was originally inspired by Sierra.vim with adding some extra colors.              
+Kaolin themes are based on the pallete that was originally inspired by [Sierra](https://github.com/AlessandroYorba/Sierra) theme for vim with adding some extra colors.              
                                                                    
 #  This package includes the following themes               
                                                                    
