@@ -15,7 +15,7 @@ Kaolin themes are based on the pallete that was originally inspired by Sierra.vi
 (require 'kaolin-themes)                                           
 ;; Choose one by yourself                                                
 (load-theme 'kaolin-dark)                                          
-```                                                            
+```    
 ##  Custom theme settings                                 
 
 ```emacs-lisp                                                                
@@ -23,14 +23,29 @@ Kaolin themes are based on the pallete that was originally inspired by Sierra.vi
 (setq kaolin-bold t       ; If nil, disable the bold style.        
       kaolin-italic t     ; If nil, disable the italic style.      
       kaolin-underline t) ; If nil, disable the underline style.   
-```                                                               
-## Some extra theme features (disabled by default)         
+```      
+## Some extra theme features (disabled by default) 
 ```emacs-lisp                                                           
 ;; If t, use the wave underline style instead of regular underline.
-(setq kaolin-wave t)                                               
-                                                                   
+(setq kaolin-wave t)
+  
 ;; When t, will display colored hl-line style instead dim gray     
 (setq kaolin-hl-line-colored t)                                    
 ```
-                                                                
+
+## Face customization 
+
+You can change some faces via `custom-theme-set-faces` (put your theme name instead of `kaolin-dark`):
+
+```emacs-lisp
+(custom-theme-set-faces                           
+ 'kaolin-dark                                 
+ '(whitespace-space ((t (:foreground "gray27")))) 
+ '(whitespace-tab   ((t (:foreground "grey27")))))
+```
+
+Additional information about face options you can find in GNU Emacs Lisp Reference Manual on the [Face Attributes](https://www.gnu.org/software/emacs/manual/html_node/elisp/Face-Attributes.html) page. 
+
+To find face name and its attributes which is under mouse cursor, you could use `M-x describe-face`. <br> Also you can call `M-x customize-face` - hit RET to customize the face at point 
+
 ######      The end of the path is the beginning.    
