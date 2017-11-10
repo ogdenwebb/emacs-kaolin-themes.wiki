@@ -46,6 +46,6 @@ You can change some faces via `custom-theme-set-faces` (put your theme name inst
 
 Additional information about face options you can find in GNU Emacs Lisp Reference Manual on the [Face Attributes](https://www.gnu.org/software/emacs/manual/html_node/elisp/Face-Attributes.html) page. 
 
-To find face name and its attributes which is under mouse cursor, you could use `M-x describe-face`. <br> Also you can call `M-x customize-face` - hit RET to customize the face at point 
+To find face name and its attributes under mouse cursor, you could use `M-x describe-face`. <br> Also you can call `M-x customize-face` - hit RET to customize the face at point 
 
 ######      The end of the path is the beginning.    
