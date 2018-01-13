@@ -9,7 +9,6 @@ Kaolin themes are based on the pallete that was originally inspired by [Sierra](
  * [kaolin-light](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-light-theme) - light variant of the original kaolin-dark        
  * [kaolin-eclipse](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-eclipse-theme) - a dark purple variant                          
 * [kaolin-ocean](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-ocean-theme) - a dark blue variant.                                                                   
-* [kaolin-tribal](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-tribal-theme) - theme based on Tribal color scheme by Dayle Rees.
 * [kaolin-galaxy](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-galaxy-theme) - bright theme based on one of the Sebastian Andaur arts.
  
 #  Configuration example
