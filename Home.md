@@ -13,10 +13,7 @@ Kaolin themes are based on the pallete that was originally inspired by [Sierra](
 * [kaolin-aurora](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-aurora-theme) - Kaolin meets polar lights.
 
 All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Roboto+Mono) font.
-```emacs-lisp   
-(add-to-list 'default-frame-alist '(font . "Roboto Mono-11.5"))`.
-```
- 
+
 #  Configuration example
 
 ```emacs-lisp                                                       
