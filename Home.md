@@ -21,7 +21,12 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ```emacs-lisp                                                       
 (require 'kaolin-themes)                                           
 ;; Choose one by yourself                                                
-(load-theme 'kaolin-dark)                                          
+(load-theme 'kaolin-dark t) 
+
+;; Or if you have use-package
+(use-package kaolin-themes
+    :config
+    (load-theme 'kaolin-dark t))                                         
 ```    
 ##  Custom theme settings                                 
 
@@ -35,9 +40,18 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ```emacs-lisp                                                           
 ;; If t, use the wave underline style instead of regular underline.
 (setq kaolin-themes-underline-wave t)
+
+;; If t, enable italic style in comments.
+(setq kaolin-themes-italic-comments  t)
   
 ;; When t, will display colored hl-line style instead dim gray     
-(setq kaolin-themes-hl-line-colored t)                                    
+(setq kaolin-themes-hl-line-colored t)       
+
+;; Enable distinct background for fringe and line numbers.
+(setq kaolin-themes-distinct-fringe t)  
+
+;; Enable distinct colors for company popup scrollbar.
+(setq kaolin-themes-distinct-company-scrollbar t)                   
 ```
 
 ## Face customization 
