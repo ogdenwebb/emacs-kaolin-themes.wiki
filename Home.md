@@ -25,8 +25,8 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 
 ;; Or if you have use-package
 (use-package kaolin-themes
-    :config
-    (load-theme 'kaolin-dark t))                                         
+  :config
+  (load-theme 'kaolin-dark t))                                         
 ```    
 ##  Custom theme settings                                 
 
