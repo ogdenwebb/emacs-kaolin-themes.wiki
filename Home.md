@@ -56,7 +56,7 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ## Treemacs theme
 ![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/45601420-17bad580-ba15-11e8-9b7e-09e924674fa8.png)
 
-### Custom options
+#### Custom options
 
 - **kaolin-themes-treemacs-hl-line** - Remap hl-line face for treemacs, uses distinct foreground and default background, t by default.
 - **kaolin-themes-treemacs-icons** - enable predefined icons from the all-the-icons pack, t by default.
