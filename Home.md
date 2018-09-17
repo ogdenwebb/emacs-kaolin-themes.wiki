@@ -19,14 +19,16 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 #  Configuration example
 
 ```emacs-lisp                                                       
-(require 'kaolin-themes)                                           
-;; Choose one by yourself                                                
-(load-theme 'kaolin-dark t) 
+(require 'kaolin-themes)
+(load-theme 'kaolin-dark t)
+;; Apply treemacs customization for Kaolin themes, requires the all-the-icons package.
+(kaolin-treemacs-theme)
 
-;; Or if you have use-package
+;; Or if you have use-package installed
 (use-package kaolin-themes
   :config
-  (load-theme 'kaolin-dark t))                                         
+  (load-theme 'kaolin-dark t)
+  (kaolin-treemacs-theme))                                         
 ```    
 ##  Custom theme settings                                 
 
