@@ -36,7 +36,10 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ;; The following set to t by default                               
 (setq kaolin-themes-bold t       ; If nil, disable the bold style.        
       kaolin-themes-italic t     ; If nil, disable the italic style.      
-      kaolin-themes-underline t) ; If nil, disable the underline style.   
+      kaolin-themes-underline t) ; If nil, disable the underline style.
+
+;; If you want to disable mode-line border, set kaolin-themes-modeline-border to nil
+(setq kaolin-themes-modeline-border nil)   
 ```      
 ## Some extra theme features (disabled by default) 
 ```emacs-lisp                                                           
@@ -46,14 +49,17 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ;; If t, enable italic style in comments.
 (setq kaolin-themes-italic-comments  t)
   
-;; When t, will display colored hl-line style instead dim gray     
+;; When t, will display colored hl-line style instead monochrome.     
 (setq kaolin-themes-hl-line-colored t)       
 
 ;; Enable distinct background for fringe and line numbers.
 (setq kaolin-themes-distinct-fringe t)  
 
 ;; Enable distinct colors for company popup scrollbar.
-(setq kaolin-themes-distinct-company-scrollbar t)                   
+(setq kaolin-themes-distinct-company-scrollbar t)
+
+;; Show git-gutter indicators as solid lines
+(setq kaolin-themes-git-gutter-solid t)           
 ```
 ## Treemacs theme
 ![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/45601420-17bad580-ba15-11e8-9b7e-09e924674fa8.png)
