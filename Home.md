@@ -77,10 +77,10 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 You can change some faces via `custom-theme-set-faces` (put your theme name instead of `kaolin-dark`):
 
 ```emacs-lisp
-(custom-theme-set-faces                           
- 'kaolin-dark                                 
- '(whitespace-space ((t (:foreground "gray27")))) 
- '(whitespace-tab   ((t (:foreground "grey27")))))
+(custom-theme-set-faces
+ 'kaolin-dark
+ '(default ((t (:background "#131b23" :foreground "#e6e6e8"))))
+ '(font-lock-keyword-face ((t (:foreground "#f5c791")))))
 ```
 
 Additional information about face options you can find in GNU Emacs Lisp Reference Manual on the [Face Attributes](https://www.gnu.org/software/emacs/manual/html_node/elisp/Face-Attributes.html) page. 
