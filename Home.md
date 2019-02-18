@@ -62,7 +62,7 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 (setq kaolin-themes-git-gutter-solid t)           
 ```
 ## Treemacs theme
-![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/45601420-17bad580-ba15-11e8-9b7e-09e924674fa8.png)
+![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/52962057-f9327f00-33a4-11e9-8ee8-2a2151913cdf.png)
 
 ###### Noto mono font
 
