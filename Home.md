@@ -39,12 +39,13 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
       kaolin-themes-underline t) ; If nil, disable the underline style.
 
 ;; If you want to disable mode-line border, set kaolin-themes-modeline-border to nil
-(setq kaolin-themes-modeline-border nil)   
+(setq kaolin-themes-modeline-border nil)
+   
+;; If you want to use flat underline style instead of wave, set kaolin-themes-underline-wave to nil
+(setq kaolin-themes-underline-wave nil)
 ```      
 ## Some extra theme features (disabled by default) 
 ```emacs-lisp                                                           
-;; If t, use the wave underline style instead of regular underline.
-(setq kaolin-themes-underline-wave t)
 
 ;; If t, enable italic style in comments.
 (setq kaolin-themes-italic-comments  t)
@@ -59,8 +60,26 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 (setq kaolin-themes-distinct-company-scrollbar t)
 
 ;; Show git-gutter indicators as solid lines
-(setq kaolin-themes-git-gutter-solid t)           
+(setq kaolin-themes-git-gutter-solid t) 
 ```
+
+## Alternative background
+
+Some themes have a kaolin-*theme name*-alt-bg variable to enable alternative background, for example kaolin-ocean has `kaolin-ocean-alt-bg` for this.
+At this moment, Kaolin light themes as alt-bg use pure white color #FFFFFF.
+
+Themes with support for alt-bg.
+- kaolin-galaxy
+- kaolin-valley-dark
+- kaolin-ocean
+- light themes: kaolin-valley-light and kaolin-light
+
+If you want to enable alternative background, set it to t.
+```emacs-lisp
+(setq kaolin-ocean-alt-bg t)
+```
+
+
 ## Treemacs theme
 ![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/52962057-f9327f00-33a4-11e9-8ee8-2a2151913cdf.png)
 
