@@ -45,7 +45,7 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ;; set kaolin-themes-underline-wave to nil
 (setq kaolin-themes-underline-wave nil)
 ```      
-## Some extra theme features (disabled by default) 
+## Some extra themes features (disabled by default) 
 ```emacs-lisp                                                           
 
 ;; If t, enable italic style in comments.
