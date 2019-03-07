@@ -41,7 +41,8 @@ All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Ro
 ;; If you want to disable mode-line border, set kaolin-themes-modeline-border to nil
 (setq kaolin-themes-modeline-border nil)
    
-;; If you want to use flat underline style instead of wave, set kaolin-themes-underline-wave to nil
+;; If you want to use flat underline style instead of wave 
+;; set kaolin-themes-underline-wave to nil
 (setq kaolin-themes-underline-wave nil)
 ```      
 ## Some extra theme features (disabled by default) 
