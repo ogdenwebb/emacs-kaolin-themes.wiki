@@ -14,7 +14,7 @@ Kaolin themes are based on the pallete that was originally inspired by [Sierra](
 * [kaolin-galaxy](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-galaxy-theme) - bright theme based on one of the Sebastian Andaur arts.
 * [kaolin-valley-dark](https://github.com/ogdenwebb/emacs-kaolin-themes/wiki/Kaolin-valley-dark-theme) - colorful Kaolin theme with brown background.
 
-All the screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Roboto+Mono) font.
+The screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Roboto+Mono) and [D2 Coding](https://github.com/naver/d2codingfont) fonts.
 
 #  Configuration example
 
