@@ -49,7 +49,7 @@ The screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Roboto
 ```emacs-lisp                                                           
 
 ;; If t, enable italic style in comments.
-(setq kaolin-themes-italic-comments  t)
+(setq kaolin-themes-italic-comments t)
   
 ;; When t, will display colored hl-line style instead monochrome.     
 (setq kaolin-themes-hl-line-colored t)       
