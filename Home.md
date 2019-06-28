@@ -88,7 +88,7 @@ If you want to enable alternative background, set it to t.
 
 #### Custom options
 
-- **kaolin-themes-treemacs-hl-line** - Remap hl-line face for treemacs, uses distinct foreground and default background, t by default.
+- **kaolin-themes-treemacs-hl-line** - Remap hl-line face for treemacs, uses distinct foreground and default background, nil by default.
 - **kaolin-themes-treemacs-icons** - enable predefined icons from the all-the-icons pack, t by default.
 - **kaolin-themes-treemacs-line-spacing** - defines line-spacing for treemacs buffer, by default is 1.
 
