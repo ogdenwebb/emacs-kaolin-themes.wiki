@@ -87,6 +87,12 @@ If you want to enable alternative background, set it to t.
 
 
 ## Treemacs theme
+
+Kaolin-themes package provides own theme for treemacs based on all-the-icons. To enable it, you can put the following string inside your config.
+```emacs-lisp
+(kaolin-treemacs-theme)
+```
+
 ![kaolin-treemacs](https://user-images.githubusercontent.com/9018005/52962057-f9327f00-33a4-11e9-8ee8-2a2151913cdf.png)
 
 ###### D2Coding font
