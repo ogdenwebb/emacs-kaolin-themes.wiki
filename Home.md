@@ -45,7 +45,8 @@ The screenshots above use [Roboto Mono](https://fonts.google.com/specimen/Roboto
 ;; set kaolin-themes-underline-wave to nil
 (setq kaolin-themes-underline-wave nil)
 
-;; If you want to use the same color for comments and metadata keys (e.g. for for tags such as #+TITLE, #+STARTUP in org-mode and etc), you can disable kaolin-themes-distinct-metakeys.
+;; If you want to use the same color for comments and metadata keys (e.g. for for tags such as #+TITLE,
+;; #+STARTUP in org-mode and etc), you can disable kaolin-themes-distinct-metakeys.
 (setq kaolin-themes-distinct-metakeys nil) 
 ```      
 ## Some extra themes features (disabled by default) 
