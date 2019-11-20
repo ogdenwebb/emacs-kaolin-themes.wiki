@@ -103,6 +103,15 @@ Kaolin-themes package provides own theme for treemacs based on all-the-icons. To
 - **kaolin-themes-treemacs-icons** - enable predefined icons from the all-the-icons pack, t by default.
 - **kaolin-themes-treemacs-line-spacing** - defines line-spacing for treemacs buffer, by default is 1.
 
+# Possible workarounds
+
+If you see weird pos-tip faces, you have to manually specify background and foreground for this package in your config.
+```emacs-lisp
+(setq pos-tip-background-color (face-background 'tooltip)
+      pos-tip-foreground-color (face-foreground 'tooltip))
+```
+
+
 ## Face customization 
 
 You can change some faces via `custom-theme-set-faces` (put your theme name instead of `kaolin-dark`):
