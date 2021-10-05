@@ -2,5 +2,5 @@ Dark purple variant of Kaolin theme for Emacs.
 
 # Screenshots
 
-![kaolin-eclipse-elisp](https://user-images.githubusercontent.com/9018005/31883801-c20d4fa6-b7f3-11e7-8828-3f14d2aaf1b6.png)
-![kaolin-eclipse-modes](https://user-images.githubusercontent.com/9018005/31883803-c236defc-b7f3-11e7-9048-911d8f234459.png)
+![kaolin-eclipse-elisp](https://user-images.githubusercontent.com/9018005/136099446-a55522fc-3e98-4629-b53e-d481ead8308e.png)
+![kaolin-eclipse-modes](https://user-images.githubusercontent.com/9018005/136099454-33a80c8c-6ca0-41ce-bbcb-fae2224ffaa9.png)
